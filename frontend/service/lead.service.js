@@ -3,7 +3,7 @@ import axios from 'axios'
 export class LeadService {
     constructor() {
         this.instance = axios.create({
-            baseURL: 'http://localhost:8000/api/v1/lead'
+            baseURL: 'https://tri-systems.onrender.com/api/v1/lead'
         })
     }
 

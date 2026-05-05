@@ -2,30 +2,30 @@ import axios from "axios"
 
 
 
-export class directMessageService{
-    constructor(){
+export class directMessageService {
+    constructor() {
         this.instance = axios.create({
-            baseURL: 'http://localhost:8000/api/v1/directMessage'
+            baseURL: 'https://tri-systems.onrender.com/api/v1/directMessage'
         })
     }
 
 
-    async addPeople(username,ownerId){
+    async addPeople(username, ownerId) {
         try {
-             const result = await this.instance.post('/addPeople',{username:username,ownerId:ownerId})
-             return result
+            const result = await this.instance.post('/addPeople', { username: username, ownerId: ownerId })
+            return result
         } catch (error) {
             console.log(error)
         }
     }
 
-    
-    async getDmPeople(ownerId){
+
+    async getDmPeople(ownerId) {
         try {
-             const result = await this.instance.get('/getDmPeople',{
+            const result = await this.instance.get('/getDmPeople', {
                 params: { ownerId: ownerId }
-             })
-             return result
+            })
+            return result
         } catch (error) {
             console.log(error)
         }

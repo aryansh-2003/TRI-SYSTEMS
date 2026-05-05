@@ -3,7 +3,7 @@ import axios from 'axios';
 export class AdminService {
     constructor() {
         this.instance = axios.create({
-            baseURL: 'http://localhost:8000/api/v1/admin'
+            baseURL: 'https://tri-systems.onrender.com/api/v1/admin'
         });
     }
 
@@ -39,7 +39,7 @@ export class AdminService {
             throw error;
         }
     }
-    
+
     logout() {
         localStorage.removeItem("adminData");
     }
