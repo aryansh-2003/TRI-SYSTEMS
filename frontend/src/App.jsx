@@ -7,13 +7,13 @@ function App() {
   useEffect(() => {
     const checkHealth = async () => {
       try {
-        const response = await axios.get('http://localhost:8000/api/v1/healthcheck');
+        const response = await axios.get('https://tri-systems.onrender.com/api/v1/healthcheck');
         console.log('Healthcheck status:', response.data);
       } catch (error) {
         console.error('Healthcheck failed:', error);
       }
     };
-    
+
     checkHealth();
   }, []);
 
