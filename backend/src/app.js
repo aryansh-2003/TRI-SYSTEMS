@@ -6,7 +6,7 @@ import cors from 'cors'
 const app = express()
 
 app.use(cors({
-    origin: ["http://localhost:5173", "http://tri-systems.vercel.app", "https://uptime.betterstack.com"],
+    origin: ["http://localhost:5173", "https://tri-systems.vercel.app/", "https://uptime.betterstack.com"],
     credentials: true
 }))
 app.use(express.json({ limit: "16kb" }))
